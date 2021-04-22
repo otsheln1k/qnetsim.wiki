@@ -1,1 +1,1 @@
-![Cool](https://s3.wi-fi.ru/cp3o/FDCER8t3CBHENDptaSjFEoXo?response-content-type=image/gif)
+![Cool](cat.gif)
